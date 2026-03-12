@@ -1,0 +1,13 @@
+# Beei Scraper Microservice
+# Python FastAPI service providing scraping, search, and video extraction
+
+crawl4ai>=0.4.0
+scrapegraphai>=1.0.0
+fastapi>=0.115.0
+uvicorn>=0.34.0
+yt-dlp>=2024.12.0
+youtube-transcript-api>=0.6.0
+duckduckgo-search>=7.0.0
+httpx>=0.28.0
+pydantic>=2.10.0
+beautifulsoup4>=4.13.0
